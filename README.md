@@ -108,7 +108,7 @@ Below are the architecture diagrams illustrating different components of the Cry
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/yourusername/crypto-monitoring-system.git
+   git clone https://github.com/venkateshP-12/crypto-monitoring-system.git 
 
    ```
 ## 🏷️ Relevant Badges
